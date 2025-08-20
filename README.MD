@@ -1,0 +1,2 @@
+el objetivo de Add Ap es que selecione aleatoriamente números de un dígito para hacer sumas del 0 al 9. Usará HTML,CCS Y JavaScript
+La Aplicaion esta centrada en niños de primaria para reforzar la práctica de suma algebráica.
